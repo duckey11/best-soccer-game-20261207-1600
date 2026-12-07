@@ -10,7 +10,7 @@ export function crowdPass(crowd, mods) {
 }
 
 export function crowdGoal(crowd) {
-  crowd.wave = 1; crowd.waveT = 0; crowd.standing = 3; crowd.cheer = 1;
+  crowd.wave = 1; crowd.waveT = 2.5; crowd.standing = 3; crowd.cheer = 1;
   crowd.meter = Math.min(100, crowd.meter + 30);
 }
 
